@@ -72,7 +72,7 @@ const Cards =[
 
 
 
-                <div className='mt-10 py-10 border-t-1 border-[#71717A] border-b-1 border-[#71717A]'>
+                <div className='mt-10 py-10 '>
                     <h1 className='font-bold text-md md:text-lg mb-2'>Description</h1>
 
                     <p className='scend '>Lorem ipsum dolar sit general sac mascho werhoLorem ipsum dolar sit general sac mascho werhoLorem ipsum dolar sit general sac mascho werhoLorem ipsum dolar sit general sac mascho werhoLorem ipsum dolar sit general sac mascho werhoLorem ipsum dolar sit general sac mascho werho</p>
