@@ -1,0 +1,22 @@
+
+
+.primary{
+    color: #F26922;
+}
+.bg-primary{
+    background-color: #F26922;
+}
+
+.active{
+    color: #F26922;
+    font-weight: bold;
+    border-bottom: 1px solid #F26922;
+}
+
+.scend{
+    color: #71717A;
+}
+
+body{
+    font-family: "Nata Sans", sans-serif;
+}
